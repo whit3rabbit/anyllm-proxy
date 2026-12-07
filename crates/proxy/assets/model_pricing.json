@@ -397,14 +397,14 @@
   },
   {
     "model_pattern": "gemini-4-argon",
-    "input_cost_per_token": 2e-06,
-    "output_cost_per_token": 1e-05,
+    "input_cost_per_token": 4e-06,
+    "output_cost_per_token": 2e-05,
     "provider": "google"
   },
   {
     "model_pattern": "gemini-4-carbon",
-    "input_cost_per_token": 2e-06,
-    "output_cost_per_token": 1e-05,
+    "input_cost_per_token": 4e-06,
+    "output_cost_per_token": 2e-05,
     "provider": "google"
   },
   {
@@ -619,8 +619,8 @@
   },
   {
     "model_pattern": "vertex_ai/gemini-4-argon",
-    "input_cost_per_token": 2e-06,
-    "output_cost_per_token": 1e-05,
+    "input_cost_per_token": 4e-06,
+    "output_cost_per_token": 2e-05,
     "provider": "google"
   },
   {
@@ -631,8 +631,8 @@
   },
   {
     "model_pattern": "vertex_ai/gemini-4-carbon",
-    "input_cost_per_token": 2e-06,
-    "output_cost_per_token": 1e-05,
+    "input_cost_per_token": 4e-06,
+    "output_cost_per_token": 2e-05,
     "provider": "google"
   },
   {
@@ -769,8 +769,8 @@
   },
   {
     "model_pattern": "daybreak-blue-latest",
-    "input_cost_per_token": 4e-06,
-    "output_cost_per_token": 2e-05,
+    "input_cost_per_token": 5e-06,
+    "output_cost_per_token": 3e-05,
     "provider": "openai"
   },
   {
@@ -1243,8 +1243,8 @@
   },
   {
     "model_pattern": "gpt-5.6",
-    "input_cost_per_token": 4e-06,
-    "output_cost_per_token": 2e-05,
+    "input_cost_per_token": 5e-06,
+    "output_cost_per_token": 3e-05,
     "provider": "openai"
   },
   {
@@ -1261,8 +1261,8 @@
   },
   {
     "model_pattern": "gpt-5.6-sol",
-    "input_cost_per_token": 4e-06,
-    "output_cost_per_token": 2e-05,
+    "input_cost_per_token": 5e-06,
+    "output_cost_per_token": 3e-05,
     "provider": "openai"
   },
   {
