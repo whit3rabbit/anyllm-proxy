@@ -408,6 +408,12 @@
     "provider": "google"
   },
   {
+    "model_pattern": "gemini-4-helium-eap",
+    "input_cost_per_token": 1.5e-06,
+    "output_cost_per_token": 7.5e-06,
+    "provider": "google"
+  },
+  {
     "model_pattern": "gemini-4-hydrogen",
     "input_cost_per_token": 1.5e-06,
     "output_cost_per_token": 7.5e-06,
@@ -465,6 +471,12 @@
     "model_pattern": "gemini-gemma-2-9b-it",
     "input_cost_per_token": 3.5e-07,
     "output_cost_per_token": 1.05e-06,
+    "provider": "google"
+  },
+  {
+    "model_pattern": "gemini-helium",
+    "input_cost_per_token": 1.5e-06,
+    "output_cost_per_token": 7.5e-06,
     "provider": "google"
   },
   {
@@ -669,6 +681,12 @@
     "model_pattern": "vertex_ai/gemini-embedding-2-preview",
     "input_cost_per_token": 2e-07,
     "output_cost_per_token": 0,
+    "provider": "google"
+  },
+  {
+    "model_pattern": "vertex_ai/gemini-helium",
+    "input_cost_per_token": 1.5e-06,
+    "output_cost_per_token": 7.5e-06,
     "provider": "google"
   },
   {
